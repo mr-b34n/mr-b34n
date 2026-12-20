@@ -1,6 +1,6 @@
-# Hi, I'm Dang The Hiep
+# Hi, I'm b34n
 
-**Full-stack Developer · ICT Student @ USTH (Vietnam)**
+**Full-stack Developer**
 
 I build full-stack web applications with a focus on TypeScript, modern React/Next.js frontends, and reliable Node.js backend services.
 
